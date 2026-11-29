@@ -9,9 +9,14 @@
 
 window.ELIJAH_UPDATES = [
   {
+    id: '2026-11-29-trading-week', date: '2026-11-29', kind: 'update',
+    title: 'Saturday review and Sunday analysis',
+    body: 'Trading now has a weekly rhythm: sessions on Tuesday and Friday, a Saturday review at 17:30 (score your trades against your plan, stats, one rule to keep and one to change) and a Sunday analysis at 18:00 (calendar, trend, key levels, 2–3 setups for the week). YouTube Shorts has been removed.'
+  },
+  {
     id: '2026-11-29-trading', date: '2026-11-29', kind: 'update',
     title: 'Side hustle: Trading',
-    body: 'Trading is now your main side hustle in the same three slots: check the market, learn one concept, paper trade one setup with your stop-loss written first, then journal it. YouTube Shorts is paused with its ideas and log kept; resume it any time in Side hustles.'
+    body: 'Trading is now your main side hustle: check the market, learn one concept, paper trade one setup with your stop-loss written first, then journal it.'
   },
   {
     id: '2026-11-27-warmups-2', date: '2026-11-27', kind: 'update',
@@ -132,16 +137,6 @@ window.ELIJAH_UPDATES = [
     id: '2026-11-14-exam-questions', date: '2026-11-14', kind: 'update',
     title: 'Exam questions instead of flashcards',
     body: 'Revision is now exam questions in a ladder: AO1 quick marks to warm up, AO2 as the main chunk, then heavy AO3 questions. Answer, check the mark scheme, give yourself the marks. Questions you get wrong come back first. Mornings are 15 minutes of AO1 reps. Plus a 30-minute wall session every day that never gets dropped.'
-  },
-  {
-    id: '2026-11-14-hustles', date: '2026-11-14', kind: 'update',
-    title: 'Side hustles, and Maths stays put',
-    body: 'New Side hustles tab. YouTube Shorts is your first project: save story ideas, track 3 a week, and see your next slots. You can rename, pause or swap projects any time; the weekly slots always go to your main one. Monday Maths no longer moves: if something clashes, it is dropped for that day.'
-  },
-  {
-    id: '2026-11-14-shorts', date: '2026-11-14', kind: 'update',
-    title: 'YouTube Shorts',
-    body: 'Three Shorts a week: Tuesday 19:45, Friday 18:45 and Sunday 18:00. Each card walks you through story, hook, AI voiceover, gameplay and captions, then upload, in about 30 minutes.'
   },
   {
     id: '2026-11-14-planner', date: '2026-11-14', kind: 'update',

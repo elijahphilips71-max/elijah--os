@@ -11,11 +11,9 @@ window.ELIJAH_DATA = {
   // Side hustles: starting projects. After the first load they live in the app (Side hustles screen),
   // where you can rename, pause, add or remove them. The `hustle` slots in the week use the main project.
   sideHustles: [
-    { id: 'trading', name: 'Trading', about: 'Learning to trade: paper trading and journalling first', perWeek: 3, ideasLabel: 'Setups to watch',
+    { id: 'trading', name: 'Trading', about: 'Learning to trade: paper trading and journalling first', perWeek: 2, ideasLabel: 'Setups to watch',
       steps: ['Check the market: watchlist and news (5 min)', 'Learn one concept, e.g. support and resistance, risk:reward, position sizing (10 min)',
         'Paper trade or backtest one setup: write entry, stop-loss and target first (10 min)', 'Journal: why you took it, what happened, one lesson (5 min)'] },
-    { id: 'shorts', name: 'YouTube Shorts', about: 'Reddit stories with AI voiceovers', perWeek: 3, ideasLabel: 'Story ideas', paused: true,
-      steps: ['Pick a story', 'Trim the script, write the hook', 'AI voiceover', 'Background gameplay + captions', 'Title, hashtags, upload'] }
   ],
 
   // Revision-guide sessions (40 min): the steps for each style. {t} becomes today's topic.
@@ -115,11 +113,11 @@ window.ELIJAH_DATA = {
     { day: 'Sat', title: 'Past paper + upper body', load: 'Low',
       time: 'Morning · 2–3 hr paper', sub: 'Upper body at 16:00, legs rest for Sunday',
       mission: 'Timed past paper, mark it properly. Upper body later, legs rest for the match.',
-      sessions: [['past-paper', '09:00'], ['wall-juggle', '13:00'], ['recovery', '15:00'], ['upper-cali-b', '16:00'], ['visualise', '20:00']] },
+      sessions: [['past-paper', '09:00'], ['wall-juggle', '13:00'], ['recovery', '15:00'], ['upper-cali-b', '16:00'], ['trade-review', '17:30'], ['visualise', '20:00']] },
     { day: 'Sun', title: 'Match day', load: 'High',
       time: 'Match day · no revision', sub: '',
       mission: 'Match day. Play simple, play fast.',
-      sessions: ['match', ['wall-light', '17:00'], ['hustle', '18:00']] }
+      sessions: ['match', ['wall-light', '17:00'], ['trade-analysis', '18:00']] }
   ],
 
   // Session cards. Each one shows on Today and Week for the days that list it.
@@ -335,6 +333,29 @@ window.ELIJAH_DATA = {
       kind: 'hustle', title: 'Side hustle', minutes: 30,
       focus: 'Thirty focused minutes on your main side hustle.',
       items: []   // the steps come from the project (Side hustles screen)
+    },
+    // Trading: the weekly review (Saturday) and analysis (Sunday). Hidden if the Trading project is paused or deleted.
+    'trade-review': {
+      kind: 'trading', project: 'trading', title: 'Saturday review', minutes: 30,
+      focus: 'Look back at this week’s trades. Judge the process, not the profit.',
+      items: [
+        { name: 'Pull up this week’s journal and paper trades', reps: '5 min' },
+        { name: 'Score each trade: did you follow your plan (entry, stop-loss, target)?', reps: '10 min' },
+        { name: 'Your stats: win rate, average reward-to-risk, biggest mistake', reps: '5 min' },
+        { name: 'One rule to keep, one rule to change next week', reps: '5 min' },
+        { name: 'Tidy “Setups to watch”: remove dead setups, keep the live ones', reps: '5 min' }
+      ]
+    },
+    'trade-analysis': {
+      kind: 'trading', project: 'trading', title: 'Sunday analysis', minutes: 40,
+      focus: 'Plan the week before the markets open. No plan, no trade.',
+      items: [
+        { name: 'Economic calendar: note this week’s big events and their days', reps: '5 min' },
+        { name: 'Weekly and daily charts of your watchlist: which way is the trend?', reps: '10 min' },
+        { name: 'Mark key levels: support, resistance, last week’s high and low', reps: '10 min' },
+        { name: 'Build 2–3 setups with entry, stop-loss and target; add them to “Setups to watch”', reps: '10 min' },
+        { name: 'Write this week’s plan in one sentence', reps: '5 min' }
+      ]
     },
     'visualise': {
       kind: 'mental', title: 'Visualisation', minutes: 5,

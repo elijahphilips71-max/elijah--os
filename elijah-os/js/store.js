@@ -72,12 +72,17 @@
     // Goals never edited from the first version's defaults follow the new plan's defaults.
     if ([150, 120, 90, 90, 60].every((g, i) => s.goals[i] === g) || [75, 75, 45, 45, 45].every((g, i) => s.goals[i] === g)) s.goals = DATA.subjects.map(x => x.goal);
     if (!Array.isArray(s.hustles)) s.hustles = defaults().hustles;
-    // Nov 2026: Trading becomes the main side hustle; YouTube Shorts is paused (its ideas and log are kept). Done once.
+    // Nov 2026: Trading becomes the main side hustle. Done once.
     if (!s.tradingSwitch) {
       s.tradingSwitch = true;
       if (!s.hustles.some(h => h.id === 'trading')) s.hustles.unshift(Object.assign({ ideas: [], log: [], paused: false }, JSON.parse(JSON.stringify(DATA.sideHustles.find(h => h.id === 'trading')))));
       else s.hustles.unshift(s.hustles.splice(s.hustles.findIndex(h => h.id === 'trading'), 1)[0]);
-      s.hustles.forEach(h => { if (h.id === 'shorts') h.paused = true; });
+    }
+    // YouTube Shorts removed (asked for), with its ideas and log. Trading's weekly target follows its two slots. Done once.
+    if (!s.shortsRemoved) {
+      s.shortsRemoved = true;
+      s.hustles = s.hustles.filter(h => h.id !== 'shorts');
+      s.hustles.forEach(h => { if (h.id === 'trading' && h.perWeek === 3) h.perWeek = 2; });
     }
     delete s.studio;
     // Completion score counts from the first day you used the app (or today).
