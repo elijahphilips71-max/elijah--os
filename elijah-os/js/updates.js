@@ -9,6 +9,11 @@
 
 window.ELIJAH_UPDATES = [
   {
+    id: '2026-11-29-trading', date: '2026-11-29', kind: 'update',
+    title: 'Side hustle: Trading',
+    body: 'Trading is now your main side hustle in the same three slots: check the market, learn one concept, paper trade one setup with your stop-loss written first, then journal it. YouTube Shorts is paused with its ideas and log kept; resume it any time in Side hustles.'
+  },
+  {
     id: '2026-11-27-warmups-2', date: '2026-11-27', kind: 'update',
     title: 'Proper warm-ups and cool-downs',
     body: 'Astro sessions now start with a 12-minute warm-up in four stages (raise, mobilise, activate, sharpen) and end with a 5-minute cool-down. Strength sessions add one easy ramp-up set before the real work.'

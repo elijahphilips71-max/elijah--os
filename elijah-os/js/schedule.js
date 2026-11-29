@@ -11,7 +11,10 @@ window.ELIJAH_DATA = {
   // Side hustles: starting projects. After the first load they live in the app (Side hustles screen),
   // where you can rename, pause, add or remove them. The `hustle` slots in the week use the main project.
   sideHustles: [
-    { id: 'shorts', name: 'YouTube Shorts', about: 'Reddit stories with AI voiceovers', perWeek: 3, ideasLabel: 'Story ideas',
+    { id: 'trading', name: 'Trading', about: 'Learning to trade: paper trading and journalling first', perWeek: 3, ideasLabel: 'Setups to watch',
+      steps: ['Check the market: watchlist and news (5 min)', 'Learn one concept, e.g. support and resistance, risk:reward, position sizing (10 min)',
+        'Paper trade or backtest one setup: write entry, stop-loss and target first (10 min)', 'Journal: why you took it, what happened, one lesson (5 min)'] },
+    { id: 'shorts', name: 'YouTube Shorts', about: 'Reddit stories with AI voiceovers', perWeek: 3, ideasLabel: 'Story ideas', paused: true,
       steps: ['Pick a story', 'Trim the script, write the hook', 'AI voiceover', 'Background gameplay + captions', 'Title, hashtags, upload'] }
   ],
 
