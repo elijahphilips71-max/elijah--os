@@ -440,6 +440,25 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:plan-5-trade-review@elijah-os
+DTSTAMP:20261109T000000Z
+DTSTART:20261114T173000
+DTEND:20261114T180000
+RRULE:FREQ=WEEKLY
+SUMMARY:Saturday review
+DESCRIPTION:Look back at this week’s trades. Judge the process\, not the p
+ rofit.\n• Pull up this week’s journal and paper trades — 5 min\n• Score e
+ ach trade: did you follow your plan (entry\, stop-loss\, target)? — 10 mi
+ n\n• Your stats: win rate\, average reward-to-risk\, biggest mistake — 5 
+ min\n• One rule to keep\, one rule to change next week — 5 min\n• Tidy “S
+ etups to watch”: remove dead setups\, keep the live ones — 5 min
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saturday review
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:plan-5-visualise@elijah-os
 DTSTAMP:20261109T000000Z
 DTSTART:20261114T200000
@@ -484,16 +503,22 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:plan-6-hustle@elijah-os
+UID:plan-6-trade-analysis@elijah-os
 DTSTAMP:20261109T000000Z
 DTSTART:20261115T180000
-DTEND:20261115T183000
+DTEND:20261115T184000
 RRULE:FREQ=WEEKLY
-SUMMARY:Side hustle
-DESCRIPTION:Thirty focused minutes on your main side hustle.
+SUMMARY:Sunday analysis
+DESCRIPTION:Plan the week before the markets open. No plan\, no trade.\n• 
+ Economic calendar: note this week’s big events and their days — 5 min\n• 
+ Weekly and daily charts of your watchlist: which way is the trend? — 10 m
+ in\n• Mark key levels: support\, resistance\, last week’s high and low — 
+ 10 min\n• Build 2–3 setups with entry\, stop-loss and target\; add them t
+ o “Setups to watch” — 10 min\n• Write this week’s plan in one sentence — 
+ 5 min
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Side hustle
+DESCRIPTION:Sunday analysis
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

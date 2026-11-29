@@ -63,7 +63,7 @@
   const KIND = {
     gym: ['Workout', 'barbell'], football: ['Pitch', 'soccer-ball'], recovery: ['Recovery', 'heartbeat'],
     revision: ['Revision', 'book-open-text'], paper: ['Past paper', 'exam'],
-    mental: ['Mindset', 'brain'], routine: ['Routine', 'moon-stars'], hustle: ['Side hustle', 'rocket-launch']
+    mental: ['Mindset', 'brain'], routine: ['Routine', 'moon-stars'], hustle: ['Side hustle', 'rocket-launch'], trading: ['Trading', 'chart-line-up']
   };
   const CONF = ['Not rated', 'Red', 'Amber', 'Green'];
   const CONF_CLS = ['', 'red', 'amber', 'green'];
@@ -798,7 +798,10 @@
   const hustles = () => st().hustles || [];
   const mainHustle = () => hustles().find(h => !h.paused) || null;
   const planOpts = {
-    hide: id => DATA.sessions[id] && DATA.sessions[id].kind === 'hustle' && !mainHustle(),
+    hide: id => { const c = DATA.sessions[id]; if (!c) return false;
+      if (c.kind === 'hustle') return !mainHustle();
+      if (c.project) return !hustles().some(h => h.id === c.project && !h.paused);
+      return false; },
     moves: date => {
       const m = (st().moves || {})[date] || {}, sh = st().shifts || [], times = {};
       Object.keys(m).forEach(k => { if (m[k] && m[k].at) times[k] = m[k].at; });
@@ -918,7 +921,7 @@
       <section class="os-card"><span class="os-k">Next slots</span>
         ${main ? (slots.length ? slots.map(x => `<div class="os-between" style="font-size:14px;min-height:36px"><span>${fmt(x.date, { weekday: 'long', day: 'numeric', month: 'short' })}${x.moved ? ` <span class="camber" style="font-size:12px">· ${esc(x.moved)}</span>` : ''}</span><span class="os-num os-muted" style="font-size:12px">${esc(x.at || '')}</span></div>`).join('') : '<span class="os-muted" style="font-size:14px">No slots in the next week.</span>')
           : '<span class="os-muted" style="font-size:14px">All projects are paused, so the slots are hidden from your plan and that time is free.</span>'}
-        <span class="os-muted" style="font-size:12px;line-height:1.5">Slots: Tuesday 19:45, Friday 18:45, Sunday 18:00, 30 minutes each. They move around games like everything else.</span>
+        <span class="os-muted" style="font-size:12px;line-height:1.5">Slots: Tuesday 20:00 and Friday 18:45, 30 minutes each. Trading also has a Saturday review (17:30) and Sunday analysis (18:00). They move around games like everything else.</span>
       </section>
     </div>`;
   }
